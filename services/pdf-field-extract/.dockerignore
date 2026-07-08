@@ -1,0 +1,31 @@
+# Build artefacts
+node_modules
+dist
+coverage
+.tsbuildinfo
+*.tsbuildinfo
+
+# Test output
+*.log
+build.log
+test-output.log
+coverage/
+
+# Local env files
+.env
+.env.local
+
+# IDE / OS
+.vscode
+.idea
+.DS_Store
+
+# Docker artefacts
+Dockerfile
+.dockerignore
+docker-compose*.yml
+
+# Docs / samples
+README.md
+*.md
+!src/**/*.md

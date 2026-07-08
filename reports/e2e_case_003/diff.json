@@ -1,0 +1,54 @@
+[
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "surgery_code",
+    "diff_type": "CALIBER_MISMATCH",
+    "rule_id": "R06",
+    "rule_name": "主要手术ICD-9-CM-3命中字典",
+    "severity": "WARN",
+    "reason": "主要手术编码为空(允许保守治疗场景)",
+    "values": {
+      "value": null
+    },
+    "expected": null,
+    "message": "主要手术编码为空(允许保守治疗场景)"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "surgery_code",
+    "diff_type": "MISSING",
+    "rule_id": "R10",
+    "rule_name": "字段在三方至少两方存在",
+    "severity": "FAIL",
+    "reason": "字段在 ['pdf', 'his', 'xml'] 缺失,仅 [] 有值",
+    "values": {
+      "present": [],
+      "missing": [
+        "pdf",
+        "his",
+        "xml"
+      ]
+    },
+    "expected": null,
+    "message": "字段在 ['pdf', 'his', 'xml'] 缺失,仅 [] 有值"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "abx_days",
+    "diff_type": "CALIBER_ABX",
+    "rule_id": "R09",
+    "rule_name": "三方字段值一致",
+    "severity": "FAIL",
+    "reason": "三方字段值不一致: pdf=8 his=4 xml=4",
+    "values": {
+      "pdf": 8,
+      "his": 4,
+      "xml": 4
+    },
+    "expected": null,
+    "message": "三方字段值不一致: pdf=8 his=4 xml=4"
+  }
+]

@@ -1,0 +1,12 @@
+hospital_id: default
+hospital_name: 某三甲医院
+department: 医保办
+contact: 内线 0000
+report_title: 医保结算差异申诉材料
+report_no_prefix: RPT
+show_report_no: true
+show_department_in_footer: true
+show_finish_separator: true
+extra:
+  region: 默认
+  case_archive: 按月归档

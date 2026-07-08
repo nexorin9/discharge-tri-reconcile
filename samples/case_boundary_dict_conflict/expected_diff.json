@@ -1,0 +1,9 @@
+{
+  "case_id": "case_boundary_dict_conflict",
+  "description": "边界:三源字典版本 = 2022 与字典当前版本 2024 不一致; 其他字段三方一致;触发 CODE_VERSION_MISMATCH",
+  "inpatient_no": "<EXAMPLE_INP_NO>",
+  "expected_diff_types": [
+    "CODE_VERSION_MISMATCH"
+  ],
+  "expected_min_count": 1
+}

@@ -1,0 +1,362 @@
+{
+  "INP0002": [
+    "days"
+  ],
+  "INP0003": [
+    "days"
+  ],
+  "INP0004": [
+    "abx_days"
+  ],
+  "INP0005": [
+    "abx_days"
+  ],
+  "INP0006": [
+    "primary_dx_code"
+  ],
+  "INP0011": [
+    "abx_days"
+  ],
+  "INP0012": [
+    "days"
+  ],
+  "INP0013": [
+    "surgery_code"
+  ],
+  "INP0015": [
+    "primary_dx_code"
+  ],
+  "INP0016": [
+    "primary_dx_code"
+  ],
+  "INP0018": [
+    "primary_dx_code"
+  ],
+  "INP0021": [
+    "surgery_code"
+  ],
+  "INP0024": [
+    "adm_date"
+  ],
+  "INP0025": [
+    "dis_date"
+  ],
+  "INP0026": [
+    "primary_dx_code"
+  ],
+  "INP0028": [
+    "surgery_code"
+  ],
+  "INP0030": [
+    "adm_date"
+  ],
+  "INP0032": [
+    "days"
+  ],
+  "INP0035": [
+    "primary_dx_code"
+  ],
+  "INP0038": [
+    "rescue_count"
+  ],
+  "INP0040": [
+    "days"
+  ],
+  "INP0041": [
+    "adm_date"
+  ],
+  "INP0044": [
+    "surgery_code"
+  ],
+  "INP0045": [
+    "primary_dx_code"
+  ],
+  "INP0047": [
+    "dis_date"
+  ],
+  "INP0048": [
+    "primary_dx_code"
+  ],
+  "INP0050": [
+    "abx_days"
+  ],
+  "INP0051": [
+    "primary_dx_code"
+  ],
+  "INP0052": [
+    "surgery_code"
+  ],
+  "INP0053": [
+    "days"
+  ],
+  "INP0054": [
+    "primary_dx_code"
+  ],
+  "INP0057": [
+    "surgery_code"
+  ],
+  "INP0058": [
+    "adm_date"
+  ],
+  "INP0060": [
+    "rescue_count"
+  ],
+  "INP0061": [
+    "adm_date"
+  ],
+  "INP0063": [
+    "surgery_code"
+  ],
+  "INP0064": [
+    "days"
+  ],
+  "INP0065": [
+    "surgery_code"
+  ],
+  "INP0067": [
+    "adm_date"
+  ],
+  "INP0070": [
+    "rescue_count"
+  ],
+  "INP0071": [
+    "surgery_code"
+  ],
+  "INP0072": [
+    "dis_date"
+  ],
+  "INP0074": [
+    "abx_days"
+  ],
+  "INP0075": [
+    "primary_dx_code"
+  ],
+  "INP0077": [
+    "primary_dx_code"
+  ],
+  "INP0080": [
+    "rescue_count"
+  ],
+  "INP0081": [
+    "surgery_code"
+  ],
+  "INP0082": [
+    "abx_days"
+  ],
+  "INP0083": [
+    "abx_days"
+  ],
+  "INP0084": [
+    "days"
+  ],
+  "INP0085": [
+    "surgery_code"
+  ],
+  "INP0088": [
+    "surgery_code"
+  ],
+  "INP0089": [
+    "rescue_count"
+  ],
+  "INP0090": [
+    "days"
+  ],
+  "INP0092": [
+    "rescue_count"
+  ],
+  "INP0093": [
+    "surgery_code"
+  ],
+  "INP0094": [
+    "primary_dx_code"
+  ],
+  "INP0095": [
+    "primary_dx_code"
+  ],
+  "INP0098": [
+    "dis_date"
+  ],
+  "INP0099": [
+    "surgery_code"
+  ],
+  "INP0101": [
+    "days"
+  ],
+  "INP0104": [
+    "adm_date"
+  ],
+  "INP0105": [
+    "adm_date"
+  ],
+  "INP0106": [
+    "abx_days"
+  ],
+  "INP0107": [
+    "abx_days"
+  ],
+  "INP0108": [
+    "adm_date"
+  ],
+  "INP0109": [
+    "abx_days"
+  ],
+  "INP0110": [
+    "primary_dx_code"
+  ],
+  "INP0111": [
+    "abx_days"
+  ],
+  "INP0112": [
+    "primary_dx_code"
+  ],
+  "INP0115": [
+    "surgery_code"
+  ],
+  "INP0116": [
+    "surgery_code"
+  ],
+  "INP0117": [
+    "primary_dx_code"
+  ],
+  "INP0118": [
+    "adm_date"
+  ],
+  "INP0119": [
+    "abx_days"
+  ],
+  "INP0121": [
+    "dis_date"
+  ],
+  "INP0124": [
+    "days"
+  ],
+  "INP0125": [
+    "primary_dx_code"
+  ],
+  "INP0126": [
+    "rescue_count"
+  ],
+  "INP0127": [
+    "adm_date"
+  ],
+  "INP0130": [
+    "abx_days"
+  ],
+  "INP0131": [
+    "abx_days"
+  ],
+  "INP0133": [
+    "primary_dx_code"
+  ],
+  "INP0134": [
+    "surgery_code"
+  ],
+  "INP0135": [
+    "rescue_count"
+  ],
+  "INP0136": [
+    "primary_dx_code"
+  ],
+  "INP0138": [
+    "rescue_count"
+  ],
+  "INP0139": [
+    "surgery_code"
+  ],
+  "INP0142": [
+    "primary_dx_code"
+  ],
+  "INP0145": [
+    "dis_date"
+  ],
+  "INP0147": [
+    "primary_dx_code"
+  ],
+  "INP0149": [
+    "dis_date"
+  ],
+  "INP0151": [
+    "primary_dx_code"
+  ],
+  "INP0152": [
+    "adm_date"
+  ],
+  "INP0155": [
+    "dis_date"
+  ],
+  "INP0156": [
+    "rescue_count"
+  ],
+  "INP0158": [
+    "primary_dx_code"
+  ],
+  "INP0159": [
+    "rescue_count"
+  ],
+  "INP0160": [
+    "days"
+  ],
+  "INP0161": [
+    "dis_date"
+  ],
+  "INP0162": [
+    "abx_days"
+  ],
+  "INP0164": [
+    "primary_dx_code"
+  ],
+  "INP0165": [
+    "adm_date"
+  ],
+  "INP0166": [
+    "adm_date"
+  ],
+  "INP0170": [
+    "surgery_code"
+  ],
+  "INP0171": [
+    "abx_days"
+  ],
+  "INP0173": [
+    "dis_date"
+  ],
+  "INP0174": [
+    "abx_days"
+  ],
+  "INP0175": [
+    "primary_dx_code"
+  ],
+  "INP0177": [
+    "surgery_code"
+  ],
+  "INP0178": [
+    "rescue_count"
+  ],
+  "INP0179": [
+    "surgery_code"
+  ],
+  "INP0180": [
+    "adm_date"
+  ],
+  "INP0186": [
+    "abx_days"
+  ],
+  "INP0187": [
+    "surgery_code"
+  ],
+  "INP0189": [
+    "primary_dx_code"
+  ],
+  "INP0190": [
+    "dis_date"
+  ],
+  "INP0192": [
+    "days"
+  ],
+  "INP0197": [
+    "dis_date"
+  ],
+  "INP0200": [
+    "surgery_code"
+  ]
+}

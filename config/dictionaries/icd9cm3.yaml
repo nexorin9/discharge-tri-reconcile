@@ -1,0 +1,61 @@
+__meta__:
+  code_system: ICD-9-CM-3
+  version: "2024"
+  language: zh-CN
+  source: "示例字典(占位/脱敏;非国家卫健委 ICD-9-CM-3 正式发布版)"
+  description: |
+    本字典为 discharge-tri-reconcile 项目自带的最小子集,用于手术编码归一。
+    字段同 icd10.yaml:code / name / category / aliases。
+
+entries:
+  # 循环系统手术
+  - code: "39.61"
+    name: "体外循环辅助开放性心脏手术"
+    category: "循环系统手术"
+    aliases: ["体外循环"]
+  - code: "36.06"
+    name: "冠状动脉支架植入术"
+    category: "循环系统手术"
+    aliases: ["PCI", "支架植入"]
+  - code: "37.22"
+    name: "左心导管检查"
+    category: "循环系统手术"
+    aliases: []
+
+  # 消化系统手术
+  - code: "45.13"
+    name: "其他内镜下大肠息肉切除术"
+    category: "消化系统手术"
+    aliases: ["肠镜下息肉切除"]
+  - code: "51.23"
+    name: "腹腔镜下胆囊切除术"
+    category: "消化系统手术"
+    aliases: ["腹腔镜胆囊切除", "LC"]
+
+  # 呼吸系统手术
+  - code: "32.30"
+    name: "肺叶切除术,未特指"
+    category: "呼吸系统手术"
+    aliases: ["肺叶切除"]
+
+  # 骨骼肌肉系统手术
+  - code: "81.51"
+    name: "全髋关节置换术"
+    category: "骨骼肌肉手术"
+    aliases: ["髋关节置换"]
+  - code: "79.35"
+    name: "股骨骨折开放性复位内固定术"
+    category: "骨骼肌肉手术"
+    aliases: ["ORIF"]
+
+  # 妇产科
+  - code: "74.0"
+    name: "低位产钳助产"
+    category: "妇产科"
+    aliases: []
+
+  # 泌尿系统
+  - code: "60.5"
+    name: "根治性前列腺切除术"
+    category: "泌尿系统手术"
+    aliases: []

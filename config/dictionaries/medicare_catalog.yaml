@@ -1,0 +1,56 @@
+__meta__:
+  code_system: MEDICARE_CATALOG
+  version: "2024"
+  language: zh-CN
+  source: "示例医保目录(占位/脱敏;非国家医保局正式目录)"
+  description: |
+    本字典为 discharge-tri-reconcile 项目自带的最小子集,用于医保目录归一、
+    甲乙丙类标记与限制条件提示。
+    字段:
+      - code: 医保目录编码(项目编码 / 药品编码)
+      - name: 项目/药品中文名
+      - category: 甲类 / 乙类 / 丙类
+      - restriction: 限制使用条件(空字符串表示无限制)
+      - aliases: 常见变体
+
+entries:
+  # 甲类(全额报销)
+  - code: "A001"
+    name: "普通门诊诊查"
+    category: "甲类"
+    restriction: ""
+    aliases: ["普通挂号"]
+  - code: "A002"
+    name: "急诊诊查"
+    category: "甲类"
+    restriction: ""
+    aliases: []
+
+  # 乙类(部分自付)
+  - code: "B100"
+    name: "冠状动脉支架"
+    category: "乙类"
+    restriction: "限急性心肌梗死介入治疗"
+    aliases: ["心脏支架"]
+  - code: "B101"
+    name: "人工髋关节"
+    category: "乙类"
+    restriction: "限首次置换"
+    aliases: []
+  - code: "B200"
+    name: "抗菌药物(头孢类)"
+    category: "乙类"
+    restriction: "限敏感菌感染"
+    aliases: ["头孢"]
+
+  # 丙类(全自费)
+  - code: "C001"
+    name: "PET-CT 检查"
+    category: "丙类"
+    restriction: ""
+    aliases: ["派特CT"]
+  - code: "C002"
+    name: "高端体检套餐"
+    category: "丙类"
+    restriction: ""
+    aliases: []

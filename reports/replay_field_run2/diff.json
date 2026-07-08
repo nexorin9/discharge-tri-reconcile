@@ -1,0 +1,110 @@
+[
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "primary_dx_code",
+    "diff_type": "CODE_VERSION_MISMATCH",
+    "rule_id": "R08",
+    "rule_name": "字典版本号一致",
+    "severity": "WARN",
+    "reason": "字典版本不一致: mismatch=[('pdf', '2023')] expected=2024",
+    "values": {
+      "value": [
+        [
+          "pdf",
+          "2023"
+        ]
+      ]
+    },
+    "expected": "2024",
+    "message": "字典版本不一致: mismatch=[('pdf', '2023')] expected=2024"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "primary_dx_code",
+    "diff_type": "CALIBER_DX",
+    "rule_id": "R09",
+    "rule_name": "三方字段值一致",
+    "severity": "FAIL",
+    "reason": "三方字段值不一致: pdf='I50' his='I50.9' xml='I50.9'",
+    "values": {
+      "pdf": "I50",
+      "his": "I50.9",
+      "xml": "I50.9"
+    },
+    "expected": null,
+    "message": "三方字段值不一致: pdf='I50' his='I50.9' xml='I50.9'"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "surgery_code",
+    "diff_type": "CODE_VERSION_MISMATCH",
+    "rule_id": "R08",
+    "rule_name": "字典版本号一致",
+    "severity": "WARN",
+    "reason": "字典版本不一致: mismatch=[('pdf', '2023')] expected=2024",
+    "values": {
+      "value": [
+        [
+          "pdf",
+          "2023"
+        ]
+      ]
+    },
+    "expected": "2024",
+    "message": "字典版本不一致: mismatch=[('pdf', '2023')] expected=2024"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "rescue_count",
+    "diff_type": "RANGE_OVERFLOW",
+    "rule_id": "R04",
+    "rule_name": "抢救次数在合理区间",
+    "severity": "FAIL",
+    "reason": "抢救次数 99 > days 7",
+    "values": {
+      "value": 99
+    },
+    "expected": "rescue_count <= days(7)",
+    "message": "抢救次数 99 > days 7"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "days",
+    "diff_type": "MISSING",
+    "rule_id": "R10",
+    "rule_name": "字段在三方至少两方存在",
+    "severity": "WARN",
+    "reason": "字段在 ['pdf'] 缺失(其余两方存在),建议复核",
+    "values": {
+      "present": [
+        "his",
+        "xml"
+      ],
+      "missing": [
+        "pdf"
+      ]
+    },
+    "expected": null,
+    "message": "字段在 ['pdf'] 缺失(其余两方存在),建议复核"
+  },
+  {
+    "diff_id": "",
+    "inpatient_no": "<EXAMPLE_INP_NO>",
+    "field_name": "abx_days",
+    "diff_type": "RANGE_OVERFLOW",
+    "rule_id": "R07",
+    "rule_name": "抗菌药使用天数不超住院天数",
+    "severity": "FAIL",
+    "reason": "abx_days=99 > days=7",
+    "values": {
+      "value": 99
+    },
+    "expected": "abx_days <= days(7)",
+    "message": "abx_days=99 > days=7"
+  }
+]

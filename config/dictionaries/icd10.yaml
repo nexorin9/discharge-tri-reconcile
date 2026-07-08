@@ -1,0 +1,84 @@
+__meta__:
+  code_system: ICD-10
+  version: "2024"
+  language: zh-CN
+  source: "示例字典(占位/脱敏;非国家卫健委 ICD-10 正式发布版)"
+  description: |
+    本字典为 discharge-tri-reconcile 项目自带的最小子集,用于演示字段归一、
+    字典版本校验与 M2 规则引擎命中。未在字典中的 ICD-10 编码会被
+    ``DictionaryLoader.normalize_icd10`` 标记为 ``NOT_FOUND``。
+
+    字段:
+      - code: 标准 ICD-10 编码(大写、点号格式,如 ``I50.9``)
+      - name: 中文名称
+      - category: 一级类别(便于按系统聚合;M2 口径分析辅助)
+      - aliases: 常见同义/拼写变体(用于历史数据归一)
+
+entries:
+  # 心血管系统
+  - code: "I50.9"
+    name: "心力衰竭,未特指"
+    category: "心血管系统"
+    aliases: ["I509", "心衰"]
+  - code: "I10"
+    name: "原发性高血压"
+    category: "心血管系统"
+    aliases: ["高血压"]
+  - code: "I21.4"
+    name: "非ST段抬高型心肌梗死"
+    category: "心血管系统"
+    aliases: ["NSTEMI"]
+
+  # 呼吸系统
+  - code: "J18.9"
+    name: "肺炎,未特指"
+    category: "呼吸系统"
+    aliases: ["肺炎"]
+  - code: "J44.1"
+    name: "慢性阻塞性肺疾病伴急性加重"
+    category: "呼吸系统"
+    aliases: ["AECOPD", "慢阻肺急性加重"]
+  - code: "J96.0"
+    name: "急性呼吸衰竭"
+    category: "呼吸系统"
+    aliases: ["急性呼衰"]
+
+  # 消化系统
+  - code: "K92.2"
+    name: "胃肠道出血,未特指"
+    category: "消化系统"
+    aliases: ["消化道出血"]
+  - code: "K80.0"
+    name: "胆囊结石伴急性胆囊炎"
+    category: "消化系统"
+    aliases: []
+
+  # 肿瘤
+  - code: "C34.9"
+    name: "肺恶性肿瘤,未特指"
+    category: "肿瘤"
+    aliases: ["肺癌"]
+  - code: "C50.9"
+    name: "乳腺恶性肿瘤,未特指"
+    category: "肿瘤"
+    aliases: ["乳腺癌"]
+
+  # 内分泌/代谢
+  - code: "E11.9"
+    name: "2型糖尿病,无并发症"
+    category: "内分泌代谢"
+    aliases: ["T2DM"]
+  - code: "E87.6"
+    name: "低钾血症"
+    category: "内分泌代谢"
+    aliases: []
+
+  # 损伤/中毒
+  - code: "S72.0"
+    name: "股骨颈骨折"
+    category: "损伤"
+    aliases: []
+  - code: "T78.4"
+    name: "过敏反应,未特指"
+    category: "损伤"
+    aliases: []

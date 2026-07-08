@@ -1,0 +1,37 @@
+# HIS 厂商 B · 东软风格 (Neusoft) schema
+# 拼音首字母列名 / '/' 日期格式 / UTF-8 编码
+# 代表:东软集团 HIS (区县级医院 / 医联体常见)
+
+vendor_id: b
+vendor_name: 东软 (Neusoft) HIS
+description: |
+  东软 Neusoft HIS 风格 CSV 输出。
+  字段名使用拼音首字母缩写(短而紧凑),日期以 YYYY/MM/DD 输出。
+  适用于医联体 / 区域平台批量导出的结算清单。
+
+field_mapping:
+  # source_field → canonical_field
+  ZYH: inpatient_no         # 住院号
+  RYRQ: adm_date            # 入院日期
+  CYRQ: dis_date            # 出院日期
+  ZYZD: primary_dx_code     # 主要诊断
+  SSBM: surgery_code        # 手术编码
+  QJCS: rescue_count        # 抢救次数
+  ZYTS: days                # 住院天数
+  KJYSYYTS: abx_days        # 抗菌药使用天数
+
+date_formats:
+  - "%Y/%m/%d"
+  - "%Y-%m-%d"
+
+required_fields:
+  - inpatient_no
+  - adm_date
+  - dis_date
+
+missing_field_strategy: warn
+
+encoding: utf-8
+delimiter: ","
+quoting: "QUOTE_MINIMAL"
+header_row: 0

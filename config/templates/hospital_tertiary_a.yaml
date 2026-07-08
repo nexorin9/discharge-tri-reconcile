@@ -1,0 +1,12 @@
+hospital_id: tertiary_a
+hospital_name: 示例三甲医院 A
+department: 医疗保险办公室
+contact: 内线 8801
+report_title: 医保结算差异申诉说明（事实陈述）
+report_no_prefix: TA-RPT
+show_report_no: true
+show_department_in_footer: true
+show_finish_separator: true
+extra:
+  region: 直辖市
+  case_archive: 季度汇总归档

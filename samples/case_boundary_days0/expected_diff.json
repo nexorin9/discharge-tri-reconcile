@@ -1,0 +1,7 @@
+{
+  "case_id": "case_boundary_days0",
+  "description": "边界:days = 0 同日出入院;adm_date == dis_date; rescue_count = 0, abx_days = 0;三方一致",
+  "inpatient_no": "<EXAMPLE_INP_NO>",
+  "expected_diff_types": [],
+  "expected_min_count": 0
+}

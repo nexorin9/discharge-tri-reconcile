@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MedicalInsurance version="2024">
+  <Settlement>
+    <InpatientNo>&lt;EXAMPLE_INP_NO&gt;</InpatientNo>
+    <AdmDate>2024-09-01</AdmDate>
+    <DisDate>2024-09-05</DisDate>
+    <PrimaryDx>I10</PrimaryDx>
+    <RescueCount>0</RescueCount>
+    <Days>4</Days>
+    <AbxDays>0</AbxDays>
+    <DrgGroup>FR29</DrgGroup>
+    <DipGroup>循环系统疾病</DipGroup>
+    <PaymentStandard>5200.0</PaymentStandard>
+  </Settlement>
+</MedicalInsurance>

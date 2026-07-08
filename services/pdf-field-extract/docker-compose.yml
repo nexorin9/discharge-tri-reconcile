@@ -1,0 +1,25 @@
+services:
+  pdf-field-extract:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: pdf-field-extract:latest
+    container_name: pdf-field-extract
+    restart: unless-stopped
+    ports:
+      - "${PORT:-8080}:8080"
+    environment:
+      NODE_ENV: production
+      PORT: 8080
+      HOST: 0.0.0.0
+      LOG_LEVEL: ${LOG_LEVEL:-info}
+      OFFLINE_MODE: ${OFFLINE_MODE:-true}
+      MODEL_NAME: ${MODEL_NAME:-claude-sonnet-4-6}
+      # Set API_KEY via env or .env file to enable the LLM extraction path.
+      API_KEY: ${API_KEY:-}
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "-", "http://127.0.0.1:8080/health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 10s

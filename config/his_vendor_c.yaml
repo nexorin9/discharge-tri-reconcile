@@ -1,0 +1,39 @@
+# HIS 厂商 C · 创业风格 (Chuangye) schema
+# 大写英文列名 / 紧凑 8 位日期 / GB18030 编码
+# 代表:创业软件(医惠)HIS, 部分二级医院 / 民营医院常见
+
+vendor_id: c
+vendor_name: 创业 (Chuangye) HIS
+description: |
+  创业医惠 Chuangye HIS 风格 CSV 输出。
+  字段名使用大写英文(下划线连接),日期以 YYYYMMDD 输出紧凑格式,
+  编码 GB18030(国内老 HIS 常见),包含 BOM 时自动剥离。
+  适用于二级医院 / 民营医院 / 部分县域医共体。
+
+field_mapping:
+  INPATIENT_NO: inpatient_no
+  ADMISSION_DATE: adm_date
+  DISCHARGE_DATE: dis_date
+  PRIMARY_DIAGNOSIS_CODE: primary_dx_code
+  SURGERY_CODE: surgery_code
+  RESCUE_TIMES: rescue_count
+  INHOSPITAL_DAYS: days
+  ANTIBIOTIC_DAYS: abx_days
+
+date_formats:
+  - "%Y%m%d"
+  - "%Y-%m-%d"
+  - "%Y/%m/%d"
+
+required_fields:
+  - inpatient_no
+  - adm_date
+  - dis_date
+
+missing_field_strategy: warn
+
+# GB18030 兼容老 HIS;utf-8-sig 自动处理 BOM
+encoding: utf-8-sig
+delimiter: ","
+quoting: "QUOTE_MINIMAL"
+header_row: 0

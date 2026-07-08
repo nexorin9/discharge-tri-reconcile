@@ -1,0 +1,57 @@
+# forbidden_words.yaml — 申诉 docx 出签前敏感词族定义(M3-4 深度化)
+#
+# 加载路径:由 cli.reconcile_cmd.py 通过 --word-list 显式加载,或由
+# draft/keyword_audit_depth.load_word_families() 默认读取
+#
+# 族语义:family 是中性的"业务解释";variants 是触发审计的具体词;任一命中
+# 即报告。description 用于事后医保办回头质疑时定位族意图。
+#
+# 族序与 keyword_audit_depth.DEFAULT_FORBIDDEN_FAMILIES 完全对齐;此处为
+# 可编辑覆盖入口。
+
+families:
+  - family: 扣分族
+    description: 医保对账扣款类表述,与"事实陈述"基调冲突
+    variants:
+      - 扣分
+      - 扣罚
+      - 扣款
+
+  - family: 违规族
+    description: 违规/违章/违法/违纪 处罚性表述
+    variants:
+      - 违规
+      - 违章
+      - 违法
+      - 违纪
+
+  - family: 判定族
+    description: 判定/定罪/有罪 法律拟人化表述
+    variants:
+      - 判定
+      - 定罪
+      - 有罪
+
+  - family: 追责族
+    description: 追责/问责/责罚/追究 责任类表述
+    variants:
+      - 追责
+      - 问责
+      - 责罚
+      - 追究
+
+  - family: 司法拟人化族
+    description: 检察官/法官/判决/责令 借用司法角色
+    variants:
+      - 检察官
+      - 法官
+      - 判决
+      - 责令
+
+  - family: 处罚族
+    description: 处罚/处分/罚款/开除 等处罚性表述
+    variants:
+      - 处罚
+      - 处分
+      - 罚款
+      - 开除

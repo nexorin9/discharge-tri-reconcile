@@ -1,0 +1,84 @@
+# M2-6 规则 DSL 配置(config/rules.yaml)
+#
+# 每条规则声明:
+#   id          规则编号(须唯一)
+#   name        规则中文名
+#   description 规则说明
+#   predicate   绑定的预定义谓词名(须在 rule_engine.RULES 中已注册)
+#   severity    默认严重度: PASS / WARN / FAIL
+#   enabled     是否启用(false 时被引擎跳过)
+#
+# 说明:predicate 采用"预定义函数名"而非任意表达式,判定逻辑由经过测试的
+# Python 谓词承担;本文件只负责开关、命名、严重度与元数据。修改后进程可通过
+# RuleSet.hot_reload() 或 CLI `rule-reload` 热加载,无需重启。
+version: "2024.1"
+rules:
+  - id: R01
+    name: 住院号非空且三方一致
+    description: 住院号是对账主键,任一方缺失或三方不一致均 FAIL。
+    predicate: R01
+    severity: FAIL
+    enabled: true
+
+  - id: R02
+    name: 入院日期早于出院日期
+    description: dis_date 必须晚于 adm_date;缺失时 WARN,格式非法或倒挂时 FAIL。
+    predicate: R02
+    severity: FAIL
+    enabled: true
+
+  - id: R03
+    name: 住院天数等于日期差
+    description: days 必须等于(dis_date - adm_date)的真实日期差,允许 days=0(同日出入院)。
+    predicate: R03
+    severity: FAIL
+    enabled: true
+
+  - id: R04
+    name: 抢救次数在合理区间
+    description: rescue_count 须 >= 0 且 <= days(允许等号边界)。
+    predicate: R04
+    severity: FAIL
+    enabled: true
+
+  - id: R05
+    name: 主要诊断ICD-10命中字典
+    description: primary_dx_code 须命中 ICD-10 字典(含 alias);未收录 FAIL,版本不一致 WARN。
+    predicate: R05
+    severity: FAIL
+    enabled: true
+
+  - id: R06
+    name: 主要手术ICD-9-CM-3命中字典
+    description: surgery_code 须命中 ICD-9-CM-3 字典;允许无手术(空值)= WARN。
+    predicate: R06
+    severity: WARN
+    enabled: true
+
+  - id: R07
+    name: 抗菌药使用天数不超住院天数
+    description: abx_days 须 <= days;允许 abx_days 缺失(WARN)。
+    predicate: R07
+    severity: FAIL
+    enabled: true
+
+  - id: R08
+    name: 字典版本号一致
+    description: ICD 编码字段的 source dict_version 须与字典 __meta__.version 一致。
+    predicate: R08
+    severity: WARN
+    enabled: true
+
+  - id: R09
+    name: 三方字段值一致
+    description: 非住院号字段的三方值须一致,不一致映射为 CALIBER_MISMATCH。
+    predicate: R09
+    severity: FAIL
+    enabled: true
+
+  - id: R10
+    name: 字段在三方至少两方存在
+    description: 缺失 1 方 WARN(映射 MISSING),缺失 2 方及以上 FAIL。
+    predicate: R10
+    severity: WARN
+    enabled: true

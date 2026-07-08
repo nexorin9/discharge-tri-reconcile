@@ -1,0 +1,10 @@
+【数值或日期范围越界事实陈述】
+
+住院号 {{ diff.inpatient_no }}：字段「{{ diff.field_name }}」的取值超出本项目规则引擎设定的合理区间，属于范围越界类差异（差异类型：{{ diff.canonical_diff_type | default('RANGE_OVERFLOW') }}）。
+- 出院小结（PDF，来源定位：{{ diff.source.pdf | default('未提供') }}）：{{ diff.values.pdf | default('（未提供）') }}
+- HIS 结算（CSV，来源定位：{{ diff.source.csv | default('未提供') }}）：{{ diff.values.his | default('（未提供）') }}
+- 医保平台回传（XML，来源定位：{{ diff.source.xml | default('未提供') }}）：{{ diff.values.xml | default('（未提供）') }}
+
+触发规则：{{ diff.rule_id | default('-') }}（{{ diff.rule_name | default('-') }}）。
+事实陈述：{{ diff.reason | default('-') }}。
+建议：请医保办联系临床科室与信息科核对原始数据来源，确认是否为录入错误或传输异常，并按实际业务情形补充说明后重新提交。

@@ -1,0 +1,10 @@
+【口径不一致事实陈述】
+
+住院号 {{ diff.inpatient_no }}：字段「{{ diff.field_name }}」在三方来源中取值不同，属于口径/定义不一致类差异（差异类型：{{ diff.canonical_diff_type | default('CALIBER_MISMATCH') }}）。
+- 出院小结（PDF，来源定位：{{ diff.source.pdf | default('未提供') }}）：{{ diff.values.pdf | default('（未提供）') }}
+- HIS 结算（CSV，来源定位：{{ diff.source.csv | default('未提供') }}）：{{ diff.values.his | default('（未提供）') }}
+- 医保平台回传（XML，来源定位：{{ diff.source.xml | default('未提供') }}）：{{ diff.values.xml | default('（未提供）') }}
+
+触发规则：{{ diff.rule_id | default('-') }}（{{ diff.rule_name | default('-') }}）。
+事实陈述：{{ diff.reason | default('-') }}。
+建议：请医保办协调信息科与病案室，依据最新院内编码规则统一字段口径，必要时附字段定义说明供医保经办机构复核。

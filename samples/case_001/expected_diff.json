@@ -1,0 +1,12 @@
+{
+  "case_id": "case_001",
+  "description": "故意在 PDF 侧触发 4 类已知差异:MISSING(days) + RANGE_OVERFLOW(abx_days=99) + RANGE_OVERFLOW(rescue=99) + CALIBER_MISMATCH(primary_dx=I50 vs 字典 I50.9) + CODE_VERSION_MISMATCH(PDF 字典版本=2023 vs 字典当前 2024)",
+  "inpatient_no": "<EXAMPLE_INP_NO>",
+  "expected_diff_types": [
+    "MISSING",
+    "CALIBER_MISMATCH",
+    "CODE_VERSION_MISMATCH",
+    "RANGE_OVERFLOW"
+  ],
+  "expected_min_count": 6
+}

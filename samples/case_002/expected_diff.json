@@ -1,0 +1,7 @@
+{
+  "case_id": "case_002",
+  "description": "三方一致基线:PDF / HIS CSV / 医保 XML 在 8 个 canonical 字段上完全对齐",
+  "inpatient_no": "<EXAMPLE_INP_NO>",
+  "expected_diff_types": [],
+  "expected_min_count": 0
+}

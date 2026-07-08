@@ -1,0 +1,37 @@
+# HIS 厂商 A · 卫宁风格 (Winning) schema
+# 中文列名 / '-' 日期格式 / UTF-8 编码
+# 代表:多数三甲医院 HIS(LIS/PACS 集成厂商)
+
+vendor_id: a
+vendor_name: 卫宁 (Winning) HIS
+description: |
+  卫宁健康 Winning 系列 HIS 风格 CSV 输出。
+  字段名使用全中文,日期以 YYYY-MM-DD 输出,UTF-8 编码。
+  适用于多数国内三甲医院结算导出场景。
+
+field_mapping:
+  # source_field → canonical_field
+  住院号: inpatient_no
+  入院日期: adm_date
+  出院日期: dis_date
+  主要诊断编码: primary_dx_code
+  主要手术编码: surgery_code
+  抢救次数: rescue_count
+  住院天数: days
+  抗菌药物使用天数: abx_days
+
+date_formats:
+  - "%Y-%m-%d"
+  - "%Y/%m/%d"
+
+required_fields:
+  - inpatient_no
+  - adm_date
+  - dis_date
+
+missing_field_strategy: warn  # warn | error | silent
+
+encoding: utf-8
+delimiter: ","
+quoting: "QUOTE_MINIMAL"
+header_row: 0

@@ -1,0 +1,37 @@
+# HIS 厂商 schema 占位（default）
+# 字段映射：source_field → canonical_field
+# Task 4 (M1-3) 会扩展为 his_vendor_a.yaml / his_vendor_b.yaml / his_vendor_c.yaml 三套 schema
+
+vendor_id: default
+vendor_name: 默认占位厂商
+description: |
+  占位 schema，待 Task 4 在 his_vendor_a.yaml（卫宁风格）/
+  his_vendor_b.yaml（东软风格）/ his_vendor_c.yaml（创业风格）中扩写。
+  本文件用于保证 config 加载路径在初始化阶段就生效。
+
+field_mapping:
+  # source_field → canonical_field
+  住院号: inpatient_no
+  入出院日期_起: adm_date
+  入出院日期_止: dis_date
+  主要诊断编码: primary_dx_code
+  主要手术编码: surgery_code
+  抢救次数: rescue_count
+  住院天数: days
+  抗菌药使用天数: abx_days
+
+date_formats:
+  - "%Y-%m-%d"
+  - "%Y/%m/%d"
+  - "%Y%m%d"
+
+required_fields:
+  - inpatient_no
+  - adm_date
+  - dis_date
+
+missing_field_strategy: warn  # warn | error | silent
+
+encoding: utf-8
+delimiter: ","
+quoting: "QUOTE_MINIMAL"

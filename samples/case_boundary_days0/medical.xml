@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MedicalInsurance version="2024">
+  <Settlement>
+    <InpatientNo>&lt;EXAMPLE_INP_NO&gt;</InpatientNo>
+    <AdmDate>2024-08-15</AdmDate>
+    <DisDate>2024-08-15</DisDate>
+    <PrimaryDx>J18.9</PrimaryDx>
+    <RescueCount>0</RescueCount>
+    <Days>0</Days>
+    <AbxDays>0</AbxDays>
+    <DrgGroup></DrgGroup>
+    <DipGroup>呼吸系统疾病</DipGroup>
+    <PaymentStandard>0.0</PaymentStandard>
+  </Settlement>
+</MedicalInsurance>

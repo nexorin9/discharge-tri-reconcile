@@ -1,0 +1,10 @@
+{
+  "case_id": "case_003",
+  "description": "部分缺失 + 部分不一致:PDF 缺失 surgery_code → MISSING; PDF 的 abx_days=8 与 HIS/XML=4 不一致 → CALIBER_MISMATCH",
+  "inpatient_no": "<EXAMPLE_INP_NO>",
+  "expected_diff_types": [
+    "MISSING",
+    "CALIBER_MISMATCH"
+  ],
+  "expected_min_count": 2
+}
